@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="nav-icons">
+            <i class="fa-brands fa-spotify"></i>
+            <i class="fa-solid fa-house"></i>
+        </div>
+
+        <div class="input-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="What do you want to play?" />
+
+            <div class="browse-icon">
+                <span class="vertical-line"></span>
+                <i class="fa-solid fa-folder-open"></i>
+            </div>
+        </div>
+
+        <div class="paragraph">
+            <a href="#">Premium</a>
+            <a href="#">Support</a>
+            <a href="#">Download</a>
+            <span class="vertical-line"></span>
+        </div>
+        <div class="arrow-icon">
+            <i class="fa-solid fa-circle-arrow-down"></i>
+            <a href="#">Install App</a>
+        </div>
+        <div class="btn">
+            <a href="#">Sign up</a>
+            <button>Log in</button>
+        </div>
+    </nav>
+
+    <section class="container">
+        <div class="side-bar">
+            <div class="heading">
+                <h3>Your Library</h3>
+                <p>+</p>
+            </div>
+
+            <div class="playlist">
+                <div class="playList-content">
+                    <div class="create-playlist">
+                        <h3>Create your first playlist</h3>
+                        <p>it's easy we'll help you</p>
+                        <button type="button">Create playlist</button>
+                    </div>
+                    <div class="create-playlist">
+                        <h3>Let's find some podcasts to follow</h3>
+                        <p>We'll keep you updated on new episodes</p>
+                        <button type="submit">Browse podcasts</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="paragraph1">
+                <a href="#">Legal</a> <a href="#">Safety & Privacy Center</a> <a href="#">Privacy Policy</a> <br> <br>
+                <a href="#">Cookies</a> <a href="#">About Ads</a> <a href="#">Accessibility</a> <br><br>
+                <a href="#" id="cookies">Cookies</a>
+            </div>
+
+            <div class="select-wrapper">
+                <i class="fa-solid fa-globe icon-left"></i>
+                <select id="btn1">
+                    <option value="">English</option>
+                    <option value="">Afrikaans</option>
+                    <option value="">Arabic</option>
+                    <option value="">Bhojpuri</option>
+                    <option value="">Bengali</option>
+                    <option value="">Hindi</option>
+                    <option value="">Greek</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="song-type">
+            <div class="song-container">
+                <div class="heading1">
+                    <h1>Music</h1>
+                </div>
+
+
+                <div class="new-music">
+                    <h1>Discover new music</h1>
+                    <div class="image-text">
+                        <div id="play-button1" class="image-wrapper">
+                            <img src="images/new-Music.jpeg" alt="">
+                            <i class="fa-solid fa-play play-icon"></i>
+                        </div>
+
+                        <h3>New Music Friday India</h3>
+                        <p>Handpicked fresh new</p>
+                        <p>international music from th...</p>
+                    </div>
+
+                    <h1>Playlists from our Editors</h1>
+                    <div class="music">
+                        <div class="musics">
+                            <div id="play-button2">
+                                <img src="images/hotHindi.jpeg" alt=""><br>
+                                <i class="fa-solid fa-play play-icon"></i>
+                            </div>
+
+                            <h3>Hot Hits Hindi</h3><br>
+                            <p>Hottest Hindi music that</p>
+                            <p>India is listening to. cover-....</p>
+                        </div>
+                        <div class="musics">
+                            <div id="play-button3">
+                                <img src="images/punjabi-song.jpeg" alt=""><br>
+                                <i class="fa-solid fa-play play-icon"></i>
+                            </div>
+
+                            <h3>Hot Hits Punjabi</h3><br>
+                            <p>Hottest Punjabi music that</p>
+                            <p>India is listening to. cover-....</p>
+                        </div>
+                        <div class="musics">
+                            <div id="play-button4">
+                                <img src="images/english-music.png" alt=""><br>
+                                <i class="fa-solid fa-play play-icon"></i>
+                            </div>
+
+                            <h3>Hot Hits English</h3><br>
+                            <p>Hottest English music that</p>
+                            <p>World is listening to. cover-....</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="line"></div>
+
+                <div class="footer">
+                    <div class="company">
+                        <h3>Company</h3><br><br>
+                        <a href="">About</a><br><br>
+                        <a href="">Jobs</a><br><br>
+                        <a href="">For the Record</a>
+                    </div>
+
+                    <div class="communities">
+                        <h3>Communities</h3><br><br>
+                        <a href="">For Artists</a><br><br>
+                        <a href="">Developers</a><br><br>
+                        <a href="">Advertising</a><br><br>
+                        <a href="">Investors</a><br><br>
+                        <a href="">Vendors</a><br><br>
+                    </div>
+
+                    <div class="useful-links">
+                        <h3>Useful links</h3><br><br>
+                        <a href="">Support</a><br><br>
+                        <a href="">Free Mobile App</a><br><br>
+                    </div>
+
+                    <div class="spotify-plans">
+                        <h3>Spotify Plans</h3><br><br>
+                        <a href="">Premium Duo</a><br><br>
+                        <a href="">Premium Family</a><br><br>
+                        <a href="">Premium Student</a><br><br>
+                        <a href="">Spotify Free</a><br>
+                    </div>
+
+                    <div class="app-icon">
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-facebook"></i>
+                    </div>
+                </div>
+
+                <div class="line1"></div>
+            </div>
+
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
